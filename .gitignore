@@ -1,0 +1,97 @@
+# -----------------------------
+# Python & Machine Learning
+# -----------------------------
+__pycache__/
+*.py[cod]
+*.so
+*.pyo
+*.pyd
+*.pkl
+*.h5
+*.hdf5
+*.ckpt
+*.pt
+*.pth
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# Logs & Outputs
+logs/
+*.log
+*.out
+*.err
+nohup.out
+
+# Model artifacts & checkpoints
+models/
+checkpoints/
+runs/
+wandb/
+mlruns/
+*.ckpt
+*.tflite
+
+# Data files (keep raw data local)
+data/
+datasets/
+*.csv
+*.tsv
+*.json
+*.parquet
+*.npz
+*.npy
+*.zip
+*.tar
+*.gz
+
+# Temporary files
+tmp/
+temp/
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Cache
+.cache/
+__pycache__/
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# IDE / Editor settings
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Jupyter extensions
+.jupyter/
+.ipynb_checkpoints/
+
+# System files
+*.bak
+*.swp
+*.swo
+
+# -----------------------------
+# Optional - Project specific
+# -----------------------------
+# Uncomment if you use Power BI or notebooks with saved outputs
+# *.pbix
+# *.html
+
+# Uncomment if large intermediate files are produced
+# intermediates/
+# outputs/
